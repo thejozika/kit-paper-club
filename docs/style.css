@@ -307,3 +307,7 @@ body > main.wrap { max-width: 72rem; }
   .evening .net { background: linear-gradient(180deg, #4664aa 0%, #4664aa 55%, rgba(70,100,170,0.15) 100%); padding-left: 4.2rem; }
 }
 @media (max-width: 760px) { .evening .net { align-items: center; } }
+.site-nav { align-items: center; }
+.site-nav a.nav-cta { background: var(--green); color: #fff; padding: 0.5rem 0.9rem; border-radius: 3px; font-weight: 500; text-decoration: none; }
+.site-nav a.nav-cta:hover { background: var(--green-dark); color: #fff; text-decoration: none; }
+@media (max-width: 560px) { .site-nav { gap: 1rem; } .site-nav a.nav-cta { padding: 0.4rem 0.7rem; } }
