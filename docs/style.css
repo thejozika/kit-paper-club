@@ -267,3 +267,6 @@ body > main { flex: 1 0 auto; }
 .team .name { font: 500 1.05rem/1.3 var(--sans); }
 body > header, body > main, body > footer { width: 100%; }
 body > main.wrap { max-width: 72rem; }
+.team > li { display: flex; flex-direction: column; align-items: center; text-align: center; width: 9.5rem; }
+.team > li > .photo { margin: 0 0 0.85rem; }
+.team > li > .name { width: 100%; text-align: center; }
