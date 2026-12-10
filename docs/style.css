@@ -318,3 +318,4 @@ body > main.wrap { max-width: 72rem; }
 .wordmark { display: inline-flex; align-items: center; gap: 0.55rem; }
 .wordmark-icon { height: 1.85rem; width: auto; display: block; }
 .wordmark > span > span { color: var(--green); } .wordmark > span { color: var(--ink); }
+.page h1.home-title { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; max-width: 22ch; }
