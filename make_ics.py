@@ -75,7 +75,7 @@ for d in a.skip:
     lines.append(f"EXDATE;TZID=Europe/Berlin:{dt.datetime.combine(dt.date.fromisoformat(d), dt.time(h, m)).strftime(fmt)}")
 lines += [
     "SUMMARY:KIT Paper Club",
-    "DESCRIPTION:" + esc("Pizza, then four 10-minute talks with 5 minutes of Q&A each. Room and registration on Luma."),
+    "DESCRIPTION:" + esc("Pizza, then four 10-minute talks with 5 minutes of Q&A each. Open networking from 19:00. Room and registration on Luma."),
 ]
 if a.room:
     lines.append("LOCATION:" + esc(a.room))

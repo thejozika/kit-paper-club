@@ -302,3 +302,8 @@ body > main.wrap { max-width: 72rem; }
   .evening-end { text-align: left; }
   .talk-parts ol { grid-template-columns: 1fr; }
 }
+.evening .net { background: linear-gradient(90deg, #4664aa 0%, #4664aa 55%, rgba(70,100,170,0) 100%); color: #fff; align-items: flex-start; padding-left: 0.9rem; text-align: left; }
+@media (max-width: 760px) {
+  .evening .net { background: linear-gradient(180deg, #4664aa 0%, #4664aa 55%, rgba(70,100,170,0.15) 100%); padding-left: 4.2rem; }
+}
+@media (max-width: 760px) { .evening .net { align-items: center; } }
