@@ -270,3 +270,35 @@ body > main.wrap { max-width: 72rem; }
 .team > li { display: flex; flex-direction: column; align-items: center; text-align: center; width: 9.5rem; }
 .team > li > .photo { margin: 0 0 0.85rem; }
 .team > li > .name { width: 100%; text-align: center; }
+
+/* Evening timeline */
+.evening-sec { margin-bottom: 3.5rem; }
+.evening { list-style: none; margin: 2.75rem 0 0; padding: 0; display: flex; gap: 3px; }
+.evening .seg { flex: var(--m) 1 0; position: relative; min-width: 0; height: 4.5rem; border-radius: 2px;
+  display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+.evening .time { position: absolute; top: -1.6rem; left: 0; font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.evening .label { font-weight: 500; font-size: 0.95rem; line-height: 1.1; }
+.evening .dur { font-size: 0.75rem; opacity: 0.85; }
+.evening .pizza { background: #df9b1b; color: #262626; }
+.evening .talk { background: var(--green); color: #fff; }
+.evening .qa { background: var(--green-tint); color: #00594c; }
+.evening .qa .dur { display: none; }
+.evening .qa .label { font-size: 0.8rem; }
+.evening-end { text-align: right; font-size: 0.85rem; color: var(--muted); margin: 0.4rem 0 0; font-variant-numeric: tabular-nums; }
+.talk-parts { margin-top: 2rem; }
+.talk-parts h3 { font: 500 1rem/1.3 var(--sans); margin: 0 0 0.75rem; }
+.talk-parts ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3px; max-width: 42rem; }
+.talk-parts li { background: var(--green); color: #fff; padding: 0.75rem 0.9rem; border-radius: 2px; font-size: 0.9rem; line-height: 1.35; }
+.talk-parts li:nth-child(2) { background: #00806f; }
+.talk-parts li:nth-child(3) { background: #006b5c; }
+.talk-parts b { display: block; font-size: 1rem; margin-bottom: 0.15rem; }
+.first-date { font-size: 1.15rem; margin: 0.5rem 0 0.5rem; }
+
+@media (max-width: 760px) {
+  .evening { flex-direction: column; gap: 3px; margin-top: 1.5rem; }
+  .evening .seg { flex: none; height: calc(var(--m) * 0.22rem + 1.6rem); flex-direction: row; justify-content: flex-start; gap: 0.6rem; padding: 0 0.8rem 0 4.2rem; }
+  .evening .time { top: 50%; transform: translateY(-50%); left: 0.8rem; color: inherit; opacity: 0.85; }
+  .evening .qa .dur { display: inline; }
+  .evening-end { text-align: left; }
+  .talk-parts ol { grid-template-columns: 1fr; }
+}
