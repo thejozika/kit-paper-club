@@ -7,8 +7,8 @@
     --muted: #666666;      /* black 60% */
     --rule: #d9d9d9;       /* black 15% */
     --paper: #ffffff;
-    --serif: "Newsreader", Georgia, serif;
-    --sans: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+    --serif: "Roboto", Arial, sans-serif;
+    --sans: "Roboto", Arial, sans-serif;
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
@@ -210,7 +210,7 @@
 .rhythm li { height: 2.75rem; border-radius: 2px; }
 .rhythm .on { background: var(--green); }
 .rhythm .off { background: transparent; border: 1px solid var(--rule); }
-.slot-facts { margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
+.slot-facts { margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 12rem)); gap: 1.5rem 3rem; }
 .slot-facts dt { font-size: 0.875rem; color: var(--muted); margin-bottom: 0.2rem; }
 .slot-facts dd { margin: 0; font: italic 400 1.25rem/1.3 var(--serif); color: var(--muted); }
 .slot-facts dd.set { font-style: normal; color: var(--ink); }
@@ -241,3 +241,12 @@
 section.block h2 + .steps, section.block h2 + .team { margin-top: 1.75rem; }
 .team { max-width: 54rem; }
 .team img.photo { object-fit: cover; border: 0; background: none; }
+
+/* Minimal pages */
+.page { padding-top: 3.5rem; padding-bottom: 5rem; min-height: 60vh; }
+.page h1 { font: 500 clamp(2.25rem, 5vw, 3.5rem)/1.05 var(--serif); letter-spacing: -0.02em; margin: 0 0 1.25rem; }
+.page .lede { max-width: 36rem; font-size: 1.1875rem; color: #3d3d3d; margin: 0 0 3.5rem; }
+.page h2 { font: 500 1.75rem/1.2 var(--serif); margin: 0 0 0.75rem; padding-top: 1.5rem; border-top: 1px solid var(--ink); }
+.page .slot-facts { margin: 2rem 0 2.5rem; }
+.next-step { margin: 0; }
+.page h1 + .team, .page h1 + * + .team { margin-top: 2rem; }

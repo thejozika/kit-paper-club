@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KIT Paper Club</title>
-<meta name="description" content="A student group at KIT. Every two weeks one person presents research, followed by a discussion. Open to everyone.">
+<meta name="description" content="A student group at KIT. One person presents a piece of research, then we discuss it. Open to everyone.">
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -14,131 +14,36 @@
   <div class="wrap">
     <a class="wordmark" href="index.html">KIT <span>Paper</span> Club</a>
     <nav class="site-nav" aria-label="Main">
-      <a href="#next">Next session</a>
-      <a href="#archive">Past sessions</a>
-      <a href="#team">Team</a>
-      <a href="propose.html">Propose a session</a>
+      <a href="index.html" aria-current="page">Upcoming</a>
+      <a href="past.html">Past sessions</a>
+      <a href="team.html">Team</a>
     </nav>
   </div>
 </header>
 
-<main>
-  <div class="wrap">
-    <div class="intro">
-      <h1>KIT Paper Club</h1>
-      <p>A student group at KIT. Every two weeks during the lecture period, one person presents a piece of research for 20 to 30 minutes, followed by a discussion. This can be a published paper, a preprint, a thesis or your own ongoing work, from any field. Sessions are open to everyone.</p>
-    </div>
+<main class="wrap page">
+  <h1>KIT Paper Club</h1>
+  <p class="lede">One person presents a piece of research, then we discuss it. A published paper, a preprint, a thesis or your own work, from any field. Open to everyone.</p>
 
-    <section class="slot" aria-labelledby="slot-h">
-      <h2 id="slot-h">Time and place</h2>
-      <ol class="rhythm" aria-hidden="true"><li class="on"></li><li class="off"></li><li class="on"></li><li class="off"></li><li class="on"></li><li class="off"></li><li class="on"></li><li class="off"></li><li class="on"></li><li class="off"></li><li class="on"></li><li class="off"></li><li class="on"></li><li class="off"></li></ol>
-      <dl class="slot-facts">
-        <div><dt>Day</dt><dd>Coming soon</dd></div>
-        <div><dt>Time</dt><dd>Coming soon</dd></div>
-        <div><dt>Room</dt><dd>Coming soon</dd></div>
-        <div><dt>Rhythm</dt><dd class="set">Every two weeks in the lecture period</dd></div>
-      </dl>
-      <!-- Once day and time are set: run make_ics.py, then replace the line below with
-           <a class="btn" href="paperclub.ics" download>Add to calendar</a> -->
-      <p class="cal-soon">Calendar entry to download coming soon, once day and time are set.</p>
-    </section>
-
-    <section class="next" id="next" aria-labelledby="next-h">
-      <div class="next-grid two">
-        <div class="when">
-          <h2 id="next-h">Next session</h2>
-          <p class="soon">Not scheduled yet</p>
-        </div>
-        <div>
-          <p class="plain">Dates and registration will be on Luma. If you want to present something, send us a proposal.</p>
-          <a class="btn" href="propose.html">Propose a session</a>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <section class="block" aria-labelledby="how-h">
-    <div class="wrap">
-      <h2 id="how-h">How a session runs</h2>
-      <ol class="steps">
-        <li><h3>Announcement</h3><p>Topic and material are announced at least a week before the session.</p></li>
-        <li><h3>Talk</h3><p>The presenter explains the question, the method and the results in 20 to 30 minutes.</p></li>
-        <li><h3>Discussion</h3><p>Questions and discussion with everyone in the room.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="block" id="archive" aria-labelledby="archive-h">
-    <div class="wrap">
-      <h2 id="archive-h">Past sessions</h2>
-      <p class="soon">None yet.</p>
-    </div>
-  </section>
-
-  <section class="block" id="team" aria-labelledby="team-h">
-    <div class="wrap">
-      <h2 id="team-h">Team</h2>
-      <!-- Photos: put e.g. docs/team/raphael.jpg (portrait, 4:5) next to the site and replace a placeholder div with
-           <img class="photo" src="team/raphael.jpg" alt="Raphael Abels"> -->
-      <ul class="team">
-        <li>
-          <div class="photo" role="img" aria-label="Photo of Raphael Abels, coming soon">Photo</div>
-          <p class="name">Raphael Abels</p>
-          <p class="role">Role coming soon</p>
-        </li>
-        <li>
-          <div class="photo" role="img" aria-label="Photo of Johannes Zimmer, coming soon">Photo</div>
-          <p class="name">Johannes Zimmer</p>
-          <p class="role">Role coming soon</p>
-        </li>
-        <li>
-          <div class="photo" role="img" aria-label="Photo placeholder">Photo</div>
-          <p class="name"><span class="tbd">Name coming soon</span></p>
-          <p class="role">Role coming soon</p>
-        </li>
-        <li>
-          <div class="photo" role="img" aria-label="Photo placeholder">Photo</div>
-          <p class="name"><span class="tbd">Name coming soon</span></p>
-          <p class="role">Role coming soon</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="block" id="join" aria-labelledby="join-h">
-    <div class="wrap">
-      <h2 id="join-h">Join</h2>
-      <p class="lead">Sessions are open to everyone. Membership is only needed to vote on how the club is run.</p>
-      <div class="join-grid">
-        <div>
-          <h3>Come to a session</h3>
-          <p>Registration for each session runs on Luma.</p>
-          <p class="soon-inline">Luma calendar coming soon</p>
-        </div>
-        <div>
-          <h3>Present your research</h3>
-          <p>Tell us what you want to present and when you are available.</p>
-          <p><a href="propose.html">Propose a session</a></p>
-        </div>
-        <div>
-          <h3>Get in touch</h3>
-          <p>Questions about the club or the sessions.</p>
-          <p class="soon-inline">Contact address coming soon</p>
-        </div>
-        <div>
-          <h3>Become a member</h3>
-          <p>Students at KIT and other Karlsruhe universities vote at the members' meeting. Everyone else can join as an associate member.</p>
-          <p><a href="satzung.pdf">Read the statutes (German, PDF)</a></p>
-        </div>
-      </div>
-    </div>
+  <section aria-labelledby="up-h">
+    <h2 id="up-h">Upcoming sessions</h2>
+    <p class="soon">None scheduled yet. Registration will be on Luma.</p>
+    <dl class="slot-facts">
+      <div><dt>Day</dt><dd>Coming soon</dd></div>
+      <div><dt>Time</dt><dd>Coming soon</dd></div>
+      <div><dt>Room</dt><dd>Coming soon</dd></div>
+    </dl>
+    <!-- Once day and time are set: run make_ics.py, then add
+         <p><a href="paperclub.ics" download>Add to calendar</a></p> -->
+    <!-- Add the club address after "mailto:" once it exists -->
+    <p class="next-step">Want to present something? <a href="mailto:?subject=KIT%20Paper%20Club%3A%20session%20proposal&amp;body=Topic%3A%0ALink%20%28if%20any%29%3A%0AWho%20presents%3A%0AShort%20description%3A%0AAvailability%3A%0AName%20and%20affiliation%3A%0A">Propose a session</a></p>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
     <p>KIT Paper Club, a student group at the Karlsruhe Institute of Technology.</p>
-    <p><a href="imprint.html">Imprint</a> &nbsp; <a href="privacy.html">Privacy</a></p>
+    <p><a href="satzung.pdf">Statutes</a> &nbsp; <a href="imprint.html">Imprint</a> &nbsp; <a href="privacy.html">Privacy</a></p>
   </div>
 </footer>
 
