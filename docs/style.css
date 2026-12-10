@@ -254,3 +254,16 @@ section.block h2 + .steps, section.block h2 + .team { margin-top: 1.75rem; }
 .team { grid-template-columns: repeat(4, minmax(0, 11rem)); gap: 2.5rem; }
 .page .lede + .byline { margin: -2.5rem 0 3.5rem; color: var(--muted); }
 @media (max-width: 760px) { .team { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Full-height layout: footer sits at the bottom of the screen */
+body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; }
+body > main { flex: 1 0 auto; }
+.page { min-height: 0; }
+
+/* Team: smaller round photos, names centred below */
+.team { grid-template-columns: repeat(auto-fill, 9.5rem); gap: 2.5rem 2rem; max-width: none; }
+.team li { text-align: center; }
+.team img.photo { width: 7.5rem; max-width: none; margin: 0 auto 0.85rem; }
+.team .name { font: 500 1.05rem/1.3 var(--sans); }
+body > header, body > main, body > footer { width: 100%; }
+body > main.wrap { max-width: 72rem; }
